@@ -1,0 +1,10 @@
+[project]
+name = "sample-python"
+version = "1.0.0"
+[project.scripts]
+sample = "sample.cli:main"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 88
+

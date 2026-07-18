@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest ecosystem support or generated workflow improvements.
+title: "Feature: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What repository or workflow should RepoPilot support better?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Share manifest examples, command conventions, or fixture ideas.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Desired generated output
+    validations:
+      required: false
